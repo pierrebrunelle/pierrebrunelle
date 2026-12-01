@@ -25,7 +25,7 @@
 I'm Co-Founder & CEO of **[Pixeltable](https://github.com/pixeltable/pixeltable)** — open-source Python infrastructure that unifies **multimodal storage, incremental computation, vector indexing, tool-calling agents, and FastAPI serving** in a single declarative `app.py`.
 
 <!-- PIXELTABLE-META:START -->
-> 📦 **Latest release:** [`v0.7.26`](https://github.com/pixeltable/pixeltable/releases/tag/v0.7.26) &nbsp;·&nbsp; ⭐ **1,667 stars** &nbsp;·&nbsp; 🍴 **246 forks** &nbsp;·&nbsp; 🧪 **[72 runnable example apps](https://pierrebrunelle.github.io/awesome-pixeltable-apps/)**
+> 📦 **Latest release:** [`v0.7.26`](https://github.com/pixeltable/pixeltable/releases/tag/v0.7.26) &nbsp;·&nbsp; ⭐ **1,668 stars** &nbsp;·&nbsp; 🍴 **246 forks** &nbsp;·&nbsp; 🧪 **[73 runnable example apps](https://pierrebrunelle.github.io/awesome-pixeltable-apps/)**
 <!-- PIXELTABLE-META:END -->
 
 ---
@@ -45,18 +45,18 @@ I'm Co-Founder & CEO of **[Pixeltable](https://github.com/pixeltable/pixeltable)
 ### Latest Runnable Pixeltable Apps
 
 <!-- AWESOME-APPS:START -->
-_Auto-synced from [`pierrebrunelle/awesome-pixeltable-apps`](https://github.com/pierrebrunelle/awesome-pixeltable-apps) (72 apps total, newest first):_
+_Auto-synced from [`pierrebrunelle/awesome-pixeltable-apps`](https://github.com/pierrebrunelle/awesome-pixeltable-apps) (73 apps total, newest first):_
 
 | App | Architecture & Features | Launch |
 | :--- | :--- | :---: |
+| **[Foundry Crucible Pours](https://github.com/pierrebrunelle/pixeltable-crucible-pours)**<br><sub>2026-11-30</sub> | A scheduled Python pipeline for factory-floor video: upload foundry pour recordings to a background route, split them into frames, flag molten-metal spills, and upsert the furnace log idempotently<br><sub>`FastAPI serving` · `Computed columns & UDFs` · `Media (images)`</sub> | [![Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/pierrebrunelle/pixeltable-crucible-pours?quickstart=1) |
 | **[Sailing Regattas](https://github.com/pierrebrunelle/pixeltable-regatta-results)**<br><sub>2026-11-29</sub> | Migrate sailing-regatta results from CSV exports into Pixeltable tables, with timedelta arithmetic on Timestamp and Date columns for cutoffs, elapsed time across a daylight saving change, protest windows and appeal deadlines<br><sub>`Computed columns & UDFs`</sub> | [![Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/pierrebrunelle/pixeltable-regatta-results?quickstart=1) |
 | **[organ-recital takes](https://github.com/pierrebrunelle/pixeltable-recital-keyframes)**<br><sub>2026-11-28</sub> | A keyframe extractor CLI for organ-recital takes: Pixeltable iterator views pull encoder keyframes and per-second frames, detect scene cuts and keep a deterministic frame sample current as takes change<br><sub>`Computed columns & UDFs` · `Media (images)`</sub> | [![Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/pierrebrunelle/pixeltable-recital-keyframes?quickstart=1) |
 | **[Quilting Guild](https://github.com/pierrebrunelle/pixeltable-quilt-ledger)**<br><sub>2026-11-27</sub> | A quilting guild's versioned pattern registry: jurors score each block on a filtered iterator view, scores survive patterns moving in and out of jury, and every change can be listed, read back, frozen or reverted<br><sub>`Versioning & snapshots` · `Views & iterators` · `Computed columns & UDFs`</sub> | [![Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/pierrebrunelle/pixeltable-quilt-ledger?quickstart=1) |
 | **[Kelp Farm](https://github.com/pierrebrunelle/pixeltable-kelp-fronds)**<br><sub>2026-11-26</sub> | Kelp-farm survey clips to a labeled FiftyOne dataset: Pixeltable extracts frames, runs image ops, holds the human grades, freezes a release snapshot and exports images, classes and frond boxes to Voxel51<br><sub>`Computed columns & UDFs` · `Media (images)`</sub> | [![Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/pierrebrunelle/pixeltable-kelp-fronds?quickstart=1) |
-| **[Bonsai Nursery](https://github.com/pierrebrunelle/pixeltable-bonsai-labels)**<br><sub>2026-11-25</sub> | Label round-trip for a bonsai nursery: export Pixeltable tables to CSV, JSONL, Parquet, COCO and PyTorch, let graders edit the labels elsewhere, re-import with lossless type checks, and diff or revert each batch by table version<br><sub>`Versioning & snapshots` · `Computed columns & UDFs` · `Media (images)`</sub> | [![Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/pierrebrunelle/pixeltable-bonsai-labels?quickstart=1) |
 
 <div align="right">
-  <sub><a href="https://pierrebrunelle.github.io/awesome-pixeltable-apps/">Browse all 72 runnable apps in the interactive gallery →</a></sub>
+  <sub><a href="https://pierrebrunelle.github.io/awesome-pixeltable-apps/">Browse all 73 runnable apps in the interactive gallery →</a></sub>
 </div>
 <!-- AWESOME-APPS:END -->
 
