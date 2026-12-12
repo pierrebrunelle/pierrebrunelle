@@ -25,7 +25,7 @@
 I'm Co-Founder & CEO of **[Pixeltable](https://github.com/pixeltable/pixeltable)** — open-source Python infrastructure that unifies **multimodal storage, incremental computation, vector indexing, tool-calling agents, and FastAPI serving** in a single declarative `app.py`.
 
 <!-- PIXELTABLE-META:START -->
-> 📦 **Latest release:** [`v0.7.27`](https://github.com/pixeltable/pixeltable/releases/tag/v0.7.27) &nbsp;·&nbsp; ⭐ **1,670 stars** &nbsp;·&nbsp; 🍴 **249 forks** &nbsp;·&nbsp; 🧪 **[83 runnable example apps](https://pierrebrunelle.github.io/awesome-pixeltable-apps/)**
+> 📦 **Latest release:** [`v0.7.27`](https://github.com/pixeltable/pixeltable/releases/tag/v0.7.27) &nbsp;·&nbsp; ⭐ **1,670 stars** &nbsp;·&nbsp; 🍴 **249 forks** &nbsp;·&nbsp; 🧪 **[84 runnable example apps](https://pierrebrunelle.github.io/awesome-pixeltable-apps/)**
 <!-- PIXELTABLE-META:END -->
 
 ---
@@ -45,18 +45,18 @@ I'm Co-Founder & CEO of **[Pixeltable](https://github.com/pixeltable/pixeltable)
 ### Latest Runnable Pixeltable Apps
 
 <!-- AWESOME-APPS:START -->
-_Auto-synced from [`pierrebrunelle/awesome-pixeltable-apps`](https://github.com/pierrebrunelle/awesome-pixeltable-apps) (83 apps total, newest first):_
+_Auto-synced from [`pierrebrunelle/awesome-pixeltable-apps`](https://github.com/pierrebrunelle/awesome-pixeltable-apps) (84 apps total, newest first):_
 
 | App | Architecture & Features | Launch |
 | :--- | :--- | :---: |
+| **[Sourdough Starter Feedings](https://github.com/pierrebrunelle/pixeltable-sourdough-starter-ledger)**<br><sub>2026-12-11</sub> | A bakery's sourdough starter feeding log migrated from SQLite and a CSV export into Pixeltable: hourly rise readings become one Array column, and hydration, peak rise and vigor are computed columns<br><sub>`Computed columns & UDFs` · `Media (images)`</sub> | [![Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/pierrebrunelle/pixeltable-sourdough-starter-ledger?quickstart=1) |
 | **[Lighthouse Keeper Logbook](https://github.com/pierrebrunelle/pixeltable-lighthouse-keeper-logbook)**<br><sub>2026-12-10</sub> | A lighthouse keeper's logbook API: parallel keepers post watch entries, notes are graded and embedded for semantic search, and every entry is mirrored to a SQL table, served by pxt service<br><sub>`FastAPI serving` · `Computed columns & UDFs`</sub> | [![Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/pierrebrunelle/pixeltable-lighthouse-keeper-logbook?quickstart=1) |
 | **[Falconry Mews Weights](https://github.com/pierrebrunelle/pixeltable-falconry-mews-weights)**<br><sub>2026-12-09</sub> | Falconry mews weight log with an audit trail: parse scale readings, keep bad cells as errors, pin versions for the vet, revert a bad batch, and detect a pinned version whose number was reused<br><sub>`Versioning & snapshots` · `Computed columns & UDFs` · `B-tree indexes`</sub> | [![Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/pierrebrunelle/pixeltable-falconry-mews-weights?quickstart=1) |
 | **[Piano Tuning Visits](https://github.com/pierrebrunelle/pixeltable-piano-tuning-visits)**<br><sub>2026-12-08</sub> | Piano-tuning visit labels: transcribe technicians' voice memos with Whisper, export the visits to a SQL database or CSV for reviewers, import the labels back, and diff or revert each batch by table version<br><sub>`Versioning & snapshots` · `Computed columns & UDFs` · `Media (images)`</sub> | [![Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/pierrebrunelle/pixeltable-piano-tuning-visits?quickstart=1) |
 | **[Track Cycling Velodrome Timing](https://github.com/pierrebrunelle/pixeltable-velodrome-lap-timing)**<br><sub>2026-12-07</sub> | Velodrome lap-timing dashboard: microsecond transponder crossings become lap times, speeds, leaderboards and photo finishes, as group_by reports in a static HTML page<br><sub>`Computed columns & UDFs`</sub> | [![Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/pierrebrunelle/pixeltable-velodrome-lap-timing?quickstart=1) |
-| **[maple-sugaring tours](https://github.com/pierrebrunelle/pixeltable-maple-sugaring-tours)**<br><sub>2026-12-06</sub> | Turn written tour-stop scripts into spoken narration with a text-to-speech pipeline: OpenAI TTS in a computed column, audio mastering, a transcription round-trip check, silence-aware segments and a local llama.cpp teaser<br><sub>`Computed columns & UDFs`</sub> | [![Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/pierrebrunelle/pixeltable-maple-sugaring-tours?quickstart=1) |
 
 <div align="right">
-  <sub><a href="https://pierrebrunelle.github.io/awesome-pixeltable-apps/">Browse all 83 runnable apps in the interactive gallery →</a></sub>
+  <sub><a href="https://pierrebrunelle.github.io/awesome-pixeltable-apps/">Browse all 84 runnable apps in the interactive gallery →</a></sub>
 </div>
 <!-- AWESOME-APPS:END -->
 
