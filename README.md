@@ -25,7 +25,7 @@
 I'm Co-Founder & CEO of **[Pixeltable](https://github.com/pixeltable/pixeltable)** — open-source Python infrastructure that unifies **multimodal storage, incremental computation, vector indexing, tool-calling agents, and FastAPI serving** in a single declarative `app.py`.
 
 <!-- PIXELTABLE-META:START -->
-> 📦 **Latest release:** [`v0.7.27`](https://github.com/pixeltable/pixeltable/releases/tag/v0.7.27) &nbsp;·&nbsp; ⭐ **1,671 stars** &nbsp;·&nbsp; 🍴 **250 forks** &nbsp;·&nbsp; 🧪 **[87 runnable example apps](https://pierrebrunelle.github.io/awesome-pixeltable-apps/)**
+> 📦 **Latest release:** [`v0.7.27`](https://github.com/pixeltable/pixeltable/releases/tag/v0.7.27) &nbsp;·&nbsp; ⭐ **1,671 stars** &nbsp;·&nbsp; 🍴 **253 forks** &nbsp;·&nbsp; 🧪 **[88 runnable example apps](https://pierrebrunelle.github.io/awesome-pixeltable-apps/)**
 <!-- PIXELTABLE-META:END -->
 
 ---
@@ -45,18 +45,18 @@ I'm Co-Founder & CEO of **[Pixeltable](https://github.com/pixeltable/pixeltable)
 ### Latest Runnable Pixeltable Apps
 
 <!-- AWESOME-APPS:START -->
-_Auto-synced from [`pierrebrunelle/awesome-pixeltable-apps`](https://github.com/pierrebrunelle/awesome-pixeltable-apps) (87 apps total, newest first):_
+_Auto-synced from [`pierrebrunelle/awesome-pixeltable-apps`](https://github.com/pierrebrunelle/awesome-pixeltable-apps) (88 apps total, newest first):_
 
 | App | Architecture & Features | Launch |
 | :--- | :--- | :---: |
+| **[City Decibel Patrol](https://github.com/pierrebrunelle/pixeltable-decibel-patrol)**<br><sub>2026-12-15</sub> | A night-time decibel patrol as a Pixeltable media pipeline: audio_splitter cuts each street recording into one-second sound levels and silence-aware loud events, YOLOX counts traffic in the video frames, and Claude Haiku writes one patrol note per stop<br><sub>`Computed columns & UDFs` · `Media (images)`</sub> | [![Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/pierrebrunelle/pixeltable-decibel-patrol?quickstart=1) |
 | **[Church Bell Change Ringing](https://github.com/pierrebrunelle/pixeltable-bell-tower-peal-book)**<br><sub>2026-12-14</sub> | A change-ringing peal book as a command-line tool: Pixeltable tables for towers, peals and ringers, custom @pxt.uda aggregates for full peals, pace and methods rung, and a schema that evolves with pxt schema diff/update<br><sub>`Computed columns & UDFs`</sub> | [![Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/pierrebrunelle/pixeltable-bell-tower-peal-book?quickstart=1) |
 | **[Ice Rink Resurfacing](https://github.com/pierrebrunelle/pixeltable-ice-rink-resurfacing)**<br><sub>2026-12-13</sub> | A scheduled ice rink pipeline: idempotent ticks ingest ice-surface checks from three time zones, computed local dates and ISO weeks decide when to resurface, a run ledger makes every tick observable, and the checks export to Parquet and a PyTorch DataLoader<br><sub>`pxt CLI & dashboard` · `Computed columns & UDFs`</sub> | [![Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/pierrebrunelle/pixeltable-ice-rink-resurfacing?quickstart=1) |
 | **[Harpsichord Restoration Workshop](https://github.com/pierrebrunelle/pixeltable-harpsichord-workshop-memory)**<br><sub>2026-12-12</sub> | A harpsichord workshop assistant with long-term memory: repair notes split into sentences and embedded, a memories table the agent writes back to through a remember tool, and a gpt-4o-mini agent that recalls both<br><sub>`pixeltable.toml config` · `Computed columns & UDFs` · `B-tree indexes`</sub> | [![Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/pierrebrunelle/pixeltable-harpsichord-workshop-memory?quickstart=1) |
 | **[Sourdough Starter Feedings](https://github.com/pierrebrunelle/pixeltable-sourdough-starter-ledger)**<br><sub>2026-12-11</sub> | A bakery's sourdough starter feeding log migrated from SQLite and a CSV export into Pixeltable: hourly rise readings become one Array column, and hydration, peak rise and vigor are computed columns<br><sub>`Computed columns & UDFs` · `Media (images)`</sub> | [![Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/pierrebrunelle/pixeltable-sourdough-starter-ledger?quickstart=1) |
-| **[Lighthouse Keeper Logbook](https://github.com/pierrebrunelle/pixeltable-lighthouse-keeper-logbook)**<br><sub>2026-12-10</sub> | A lighthouse keeper's logbook API: parallel keepers post watch entries, notes are graded and embedded for semantic search, and every entry is mirrored to a SQL table, served by pxt service<br><sub>`FastAPI serving` · `Computed columns & UDFs`</sub> | [![Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/pierrebrunelle/pixeltable-lighthouse-keeper-logbook?quickstart=1) |
 
 <div align="right">
-  <sub><a href="https://pierrebrunelle.github.io/awesome-pixeltable-apps/">Browse all 87 runnable apps in the interactive gallery →</a></sub>
+  <sub><a href="https://pierrebrunelle.github.io/awesome-pixeltable-apps/">Browse all 88 runnable apps in the interactive gallery →</a></sub>
 </div>
 <!-- AWESOME-APPS:END -->
 
