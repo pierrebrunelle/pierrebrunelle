@@ -25,7 +25,7 @@
 I'm Co-Founder & CEO of **[Pixeltable](https://github.com/pixeltable/pixeltable)** — open-source Python infrastructure that unifies **multimodal storage, incremental computation, vector indexing, tool-calling agents, and FastAPI serving** in a single declarative `app.py`.
 
 <!-- PIXELTABLE-META:START -->
-> 📦 **Latest release:** [`v0.7.27`](https://github.com/pixeltable/pixeltable/releases/tag/v0.7.27) &nbsp;·&nbsp; ⭐ **1,674 stars** &nbsp;·&nbsp; 🍴 **255 forks** &nbsp;·&nbsp; 🧪 **[94 runnable example apps](https://pierrebrunelle.github.io/awesome-pixeltable-apps/)**
+> 📦 **Latest release:** [`v0.7.27`](https://github.com/pixeltable/pixeltable/releases/tag/v0.7.27) &nbsp;·&nbsp; ⭐ **1,676 stars** &nbsp;·&nbsp; 🍴 **255 forks** &nbsp;·&nbsp; 🧪 **[95 runnable example apps](https://pierrebrunelle.github.io/awesome-pixeltable-apps/)**
 <!-- PIXELTABLE-META:END -->
 
 ---
@@ -45,18 +45,18 @@ I'm Co-Founder & CEO of **[Pixeltable](https://github.com/pixeltable/pixeltable)
 ### Latest Runnable Pixeltable Apps
 
 <!-- AWESOME-APPS:START -->
-_Auto-synced from [`pierrebrunelle/awesome-pixeltable-apps`](https://github.com/pierrebrunelle/awesome-pixeltable-apps) (94 apps total, newest first):_
+_Auto-synced from [`pierrebrunelle/awesome-pixeltable-apps`](https://github.com/pierrebrunelle/awesome-pixeltable-apps) (95 apps total, newest first):_
 
 | App | Architecture & Features | Launch |
 | :--- | :--- | :---: |
+| **[airport de-icing pad treatments](https://github.com/pierrebrunelle/pixeltable-deicing-pad-log)**<br><sub>2026-12-22</sub> | Migrate an airport de-icing log from SQLite with a scheduled, idempotent pipeline and time-zone-aware computed columns<br><sub>`Computed columns & UDFs` · `B-tree indexes`</sub> | [![Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/pierrebrunelle/pixeltable-deicing-pad-log?quickstart=1) |
 | **[glassblowing marvering glory-hole annealing](https://github.com/pierrebrunelle/pixeltable-glassblowing-marver)**<br><sub>2026-12-21</sub> | Glassblowing marvering video-segment RAG agent with LLM-as-judge grading, dual embedding indexes, and index lifecycle ops<br><sub>`Computed columns & UDFs` · `B-tree indexes` · `Media (images)`</sub> | [![Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/pierrebrunelle/pixeltable-glassblowing-marver?quickstart=1) |
 | **[Karst Speleothem Calcite Laminae](https://github.com/pierrebrunelle/pixeltable-speleothem-laminae)**<br><sub>2026-12-20</sub> | Karst speleothem calcite laminae batch ETL: Parquet import, custom @pxt.iterator view, concurrent writers benchmark, and LanceDB vector export<br><sub>`Concurrency` · `Computed columns & UDFs`</sub> | [![Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/pierrebrunelle/pixeltable-speleothem-laminae?quickstart=1) |
 | **[Herbarium Specimen Sheets](https://github.com/pierrebrunelle/pixeltable-herbarium-sheets)**<br><sub>2026-12-19</sub> | A herbarium specimen sheet intake API: multipart uploads of scanned sheets, computed scan-resolution bands, and reproducible random and family-stratified review samples, served by pxt service<br><sub>`FastAPI serving` · `Computed columns & UDFs` · `B-tree indexes` · `Media (images)`</sub> | [![Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/pierrebrunelle/pixeltable-herbarium-sheets?quickstart=1) |
 | **[Pendulum Escapement Regulation](https://github.com/pierrebrunelle/pixeltable-pendulum-escapement)**<br><sub>2026-12-18</sub> | Pendulum escapement regulation audit trail: custom UDAs, immutable snapshots, on_error recovery, pxt revert, and pxt rename<br><sub>`Computed columns & UDFs`</sub> | [![Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/pierrebrunelle/pixeltable-pendulum-escapement?quickstart=1) |
-| **[Arborist Hazard Memos](https://github.com/pierrebrunelle/pixeltable-arborist-hazard-memos)**<br><sub>2026-12-17</sub> | Arborist hazard memos: street-walk voice memos transcribed with WhisperX, sent out as an Excel label sheet, re-imported with import_excel, validated with a Pydantic model and diffed across table versions<br><sub>`Versioning & snapshots` · `Computed columns & UDFs` · `Media (images)`</sub> | [![Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/pierrebrunelle/pixeltable-arborist-hazard-memos?quickstart=1) |
 
 <div align="right">
-  <sub><a href="https://pierrebrunelle.github.io/awesome-pixeltable-apps/">Browse all 94 runnable apps in the interactive gallery →</a></sub>
+  <sub><a href="https://pierrebrunelle.github.io/awesome-pixeltable-apps/">Browse all 95 runnable apps in the interactive gallery →</a></sub>
 </div>
 <!-- AWESOME-APPS:END -->
 
