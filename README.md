@@ -25,7 +25,7 @@
 I'm Co-Founder & CEO of **[Pixeltable](https://github.com/pixeltable/pixeltable)** — open-source Python infrastructure that unifies **multimodal storage, incremental computation, vector indexing, tool-calling agents, and FastAPI serving** in a single declarative `app.py`.
 
 <!-- PIXELTABLE-META:START -->
-> 📦 **Latest release:** [`v0.7.27`](https://github.com/pixeltable/pixeltable/releases/tag/v0.7.27) &nbsp;·&nbsp; ⭐ **1,683 stars** &nbsp;·&nbsp; 🍴 **257 forks** &nbsp;·&nbsp; 🧪 **[100 runnable example apps](https://pierrebrunelle.github.io/awesome-pixeltable-apps/)**
+> 📦 **Latest release:** [`v0.7.27`](https://github.com/pixeltable/pixeltable/releases/tag/v0.7.27) &nbsp;·&nbsp; ⭐ **1,684 stars** &nbsp;·&nbsp; 🍴 **258 forks** &nbsp;·&nbsp; 🧪 **[101 runnable example apps](https://pierrebrunelle.github.io/awesome-pixeltable-apps/)**
 <!-- PIXELTABLE-META:END -->
 
 ---
@@ -45,18 +45,18 @@ I'm Co-Founder & CEO of **[Pixeltable](https://github.com/pixeltable/pixeltable)
 ### Latest Runnable Pixeltable Apps
 
 <!-- AWESOME-APPS:START -->
-_Auto-synced from [`pierrebrunelle/awesome-pixeltable-apps`](https://github.com/pierrebrunelle/awesome-pixeltable-apps) (100 apps total, newest first):_
+_Auto-synced from [`pierrebrunelle/awesome-pixeltable-apps`](https://github.com/pierrebrunelle/awesome-pixeltable-apps) (101 apps total, newest first):_
 
 | App | Architecture & Features | Launch |
 | :--- | :--- | :---: |
+| **[Salt Pan Brine Density](https://github.com/pierrebrunelle/pixeltable-salt-pan-evaporation)**<br><sub>2026-12-28</sub> | Salt pan brine density & evaporation telemetry API with Pixeltable FastAPIRouter, self-hosted FastAPI mounting, and ResultCursor NDJSON streaming<br><sub>`Pixeltable Cloud` · `FastAPI serving` · `Data reads & writes` · `Computed columns & UDFs`</sub> | [![Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/pierrebrunelle/pixeltable-salt-pan-evaporation?quickstart=1) |
 | **[Clock Tower Winding](https://github.com/pierrebrunelle/pixeltable-clock-tower-winding)**<br><sub>2026-12-27</sub> | Keep an audit trail of clock tower windings, read older versions, snapshot a clean state and revert a bad batch<br><sub>`Computed columns & UDFs`</sub> | [![Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/pierrebrunelle/pixeltable-clock-tower-winding?quickstart=1) |
 | **[Kilim rug wear marks](https://github.com/pierrebrunelle/pixeltable-kilim-rug-wear)**<br><sub>2026-12-26</sub> | Correct image labels in a JSON Lines file, import them back, compare versions and export COCO<br><sub>`Versioning & snapshots` · `Computed columns & UDFs` · `Media (images)`</sub> | [![Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/pierrebrunelle/pixeltable-kilim-rug-wear?quickstart=1) |
 | **[Kite festival entries](https://github.com/pierrebrunelle/pixeltable-kite-festival)**<br><sub>2026-12-25</sub> | A static kite festival scoreboard with joined standings, judged scores and a clean schema, built from three Pixeltable tables<br><sub>`Computed columns & UDFs`</sub> | [![Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/pierrebrunelle/pixeltable-kite-festival?quickstart=1) |
 | **[Numismatic Coin Scans](https://github.com/pierrebrunelle/pixeltable-numismatic-coins)**<br><sub>2026-12-24</sub> | Inspect scanned coins: tile each scan, find dark defects, draw them and score the detector against marked defects<br><sub>`pxt CLI & dashboard` · `Computed columns & UDFs` · `Media (images)`</sub> | [![Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/pierrebrunelle/pixeltable-numismatic-coins?quickstart=1) |
-| **[Mushroom foray finds](https://github.com/pierrebrunelle/pixeltable-mushroom-foray)**<br><sub>2026-12-23</sub> | Command-line foray book that resolves mushroom names with an async, rate-limited lookup in a computed column<br><sub>`Computed columns & UDFs` · `B-tree indexes`</sub> | [![Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/pierrebrunelle/pixeltable-mushroom-foray?quickstart=1) |
 
 <div align="right">
-  <sub><a href="https://pierrebrunelle.github.io/awesome-pixeltable-apps/">Browse all 100 runnable apps in the interactive gallery →</a></sub>
+  <sub><a href="https://pierrebrunelle.github.io/awesome-pixeltable-apps/">Browse all 101 runnable apps in the interactive gallery →</a></sub>
 </div>
 <!-- AWESOME-APPS:END -->
 
