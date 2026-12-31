@@ -25,7 +25,7 @@
 I'm Co-Founder & CEO of **[Pixeltable](https://github.com/pixeltable/pixeltable)** — open-source Python infrastructure that unifies **multimodal storage, incremental computation, vector indexing, tool-calling agents, and FastAPI serving** in a single declarative `app.py`.
 
 <!-- PIXELTABLE-META:START -->
-> 📦 **Latest release:** [`v0.7.28`](https://github.com/pixeltable/pixeltable/releases/tag/v0.7.28) &nbsp;·&nbsp; ⭐ **1,686 stars** &nbsp;·&nbsp; 🍴 **259 forks** &nbsp;·&nbsp; 🧪 **[103 runnable example apps](https://pierrebrunelle.github.io/awesome-pixeltable-apps/)**
+> 📦 **Latest release:** [`v0.7.28`](https://github.com/pixeltable/pixeltable/releases/tag/v0.7.28) &nbsp;·&nbsp; ⭐ **1,686 stars** &nbsp;·&nbsp; 🍴 **259 forks** &nbsp;·&nbsp; 🧪 **[104 runnable example apps](https://pierrebrunelle.github.io/awesome-pixeltable-apps/)**
 <!-- PIXELTABLE-META:END -->
 
 ---
@@ -45,18 +45,18 @@ I'm Co-Founder & CEO of **[Pixeltable](https://github.com/pixeltable/pixeltable)
 ### Latest Runnable Pixeltable Apps
 
 <!-- AWESOME-APPS:START -->
-_Auto-synced from [`pierrebrunelle/awesome-pixeltable-apps`](https://github.com/pierrebrunelle/awesome-pixeltable-apps) (103 apps total, newest first):_
+_Auto-synced from [`pierrebrunelle/awesome-pixeltable-apps`](https://github.com/pierrebrunelle/awesome-pixeltable-apps) (104 apps total, newest first):_
 
 | App | Architecture & Features | Launch |
 | :--- | :--- | :---: |
+| **[Marionette Puppet Maintenance](https://github.com/pierrebrunelle/pixeltable-marionette-maintenance)**<br><sub>2026-12-31</sub> | Find repair instructions and illustrations for marionettes and check spare parts through MCP<br><sub>`Agents & tool calling` · `Computed columns & UDFs` · `B-tree indexes` · `Media (images)`</sub> | [![Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/pierrebrunelle/pixeltable-marionette-maintenance?quickstart=1) |
 | **[Letterpress Print Jobs](https://github.com/pierrebrunelle/pixeltable-letterpress-job-drops)**<br><sub>2026-12-30</sub> | Load letterpress print-job drop folders of Parquet files into Pixeltable from a command-line tool, locally or on Pixeltable Cloud<br><sub>`pxt CLI & dashboard` · `Pixeltable Cloud` · `Computed columns & UDFs` · `B-tree indexes`</sub> | [![Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/pierrebrunelle/pixeltable-letterpress-job-drops?quickstart=1) |
 | **[Avalanche Transceiver Rescue Drills](https://github.com/pierrebrunelle/pixeltable-avalanche-rescue-drills)**<br><sub>2026-12-29</sub> | Turn avalanche rescue training drills into an Apache Iceberg archive and round-trip corrections<br><sub>`Import / export` · `pxt CLI & dashboard` · `B-tree indexes`</sub> | [![Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/pierrebrunelle/pixeltable-avalanche-rescue-drills?quickstart=1) |
 | **[Salt Pan Brine Density](https://github.com/pierrebrunelle/pixeltable-salt-pan-evaporation)**<br><sub>2026-12-28</sub> | Salt pan brine density & evaporation telemetry API with Pixeltable FastAPIRouter, self-hosted FastAPI mounting, and ResultCursor NDJSON streaming<br><sub>`Pixeltable Cloud` · `FastAPI serving` · `Data reads & writes` · `Computed columns & UDFs`</sub> | [![Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/pierrebrunelle/pixeltable-salt-pan-evaporation?quickstart=1) |
 | **[Clock Tower Winding](https://github.com/pierrebrunelle/pixeltable-clock-tower-winding)**<br><sub>2026-12-27</sub> | Keep an audit trail of clock tower windings, read older versions, snapshot a clean state and revert a bad batch<br><sub>`Computed columns & UDFs`</sub> | [![Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/pierrebrunelle/pixeltable-clock-tower-winding?quickstart=1) |
-| **[Kilim rug wear marks](https://github.com/pierrebrunelle/pixeltable-kilim-rug-wear)**<br><sub>2026-12-26</sub> | Correct image labels in a JSON Lines file, import them back, compare versions and export COCO<br><sub>`Versioning & snapshots` · `Computed columns & UDFs` · `Media (images)`</sub> | [![Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/pierrebrunelle/pixeltable-kilim-rug-wear?quickstart=1) |
 
 <div align="right">
-  <sub><a href="https://pierrebrunelle.github.io/awesome-pixeltable-apps/">Browse all 103 runnable apps in the interactive gallery →</a></sub>
+  <sub><a href="https://pierrebrunelle.github.io/awesome-pixeltable-apps/">Browse all 104 runnable apps in the interactive gallery →</a></sub>
 </div>
 <!-- AWESOME-APPS:END -->
 
