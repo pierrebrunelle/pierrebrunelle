@@ -25,7 +25,7 @@
 I'm Co-Founder & CEO of **[Pixeltable](https://github.com/pixeltable/pixeltable)** — open-source Python infrastructure that unifies **multimodal storage, incremental computation, vector indexing, tool-calling agents, and FastAPI serving** in a single declarative `app.py`.
 
 <!-- PIXELTABLE-META:START -->
-> 📦 **Latest release:** [`v0.7.28`](https://github.com/pixeltable/pixeltable/releases/tag/v0.7.28) &nbsp;·&nbsp; ⭐ **1,686 stars** &nbsp;·&nbsp; 🍴 **259 forks** &nbsp;·&nbsp; 🧪 **[104 runnable example apps](https://pierrebrunelle.github.io/awesome-pixeltable-apps/)**
+> 📦 **Latest release:** [`v0.7.28`](https://github.com/pixeltable/pixeltable/releases/tag/v0.7.28) &nbsp;·&nbsp; ⭐ **1,687 stars** &nbsp;·&nbsp; 🍴 **258 forks** &nbsp;·&nbsp; 🧪 **[104 runnable example apps](https://pierrebrunelle.github.io/awesome-pixeltable-apps/)**
 <!-- PIXELTABLE-META:END -->
 
 ---
